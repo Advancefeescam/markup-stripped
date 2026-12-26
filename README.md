@@ -34,7 +34,7 @@ $env:MARKUP_KS_PASS = "<your-keystore-password>"
 
 ## Prebuilt APK
 
-Download the signed `Markup-stripped-arm64.apk` and `SHA256SUMS.txt` from the private **Releases** tab of this repository, then install via:
+Download the signed `Markup-stripped-arm64.apk` and `SHA256SUMS.txt` from the **Releases** tab of this repository, then install via:
 
 ```powershell
 adb install -r Markup-stripped-arm64.apk
