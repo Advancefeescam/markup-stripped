@@ -1,15 +1,12 @@
-# Build artifacts & downloaded tools
-tools/
-decoded/
-markup-unsigned.apk
-markup-aligned.apk
-Markup-stripped-arm64.apk
+# Build artifacts & local tools
 *.apk
-SHA256SUMS.txt
-
-# Never commit keystores or secrets
+*.apk.idsig
 *.jks
 *.keystore
 *.p12
-*.pk8
-*.pem
+*.jar
+decoded/
+tools/
+work/
+SHA256SUMS.txt
+__pycache__/

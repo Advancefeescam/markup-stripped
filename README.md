@@ -12,6 +12,7 @@ Offline, zero-permission repack of **Google Markup** (`com.google.android.markup
 | `com.google.android.markup.sticker.StickerActivity` | `<activity>` | Removed | Exported Pixel Sticker activity |
 | `com.google.android.gms.version` | `<meta-data>` | Removed | Google Play Services metadata |
 | `com.google.android.build.data.PropertiesServiceHolder` | `<service>` | Removed | Internal Google build-data service |
+| `android:allowBackup` | `<application>` | Set to `false` | Disables Android backup extraction |
 | `com.google.android.markup.AnnotateActivity` (`ACTION_EDIT` + `image/*`) | `<activity>` | Kept | Core screenshot crop & annotation editor |
 | `androidx.core.content.FileProvider` (`@xml/file_paths`) | `<provider>` | Kept | Saving and returning edited screenshots |
 
